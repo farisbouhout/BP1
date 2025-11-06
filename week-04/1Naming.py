@@ -1,41 +1,13 @@
-# User_name | variabele | snake_case
+# Opdracht 1: Naming Conventions
 
-# last-name  | variabele | snake_case
+# CamelCase (gebruik bij variabelen in sommige talen, Python gebruikt snake_case voor variabelen)
+camelCaseVariable = "Hallo CamelCase"
 
-# HTTPresponseCode | variabele | SCREAMING_SNAKE_CASE (const)
+# PascalCase (gebruik bij klassen)
+PascalCaseClass = "Hallo PascalCase"
 
-# total-price | variabele | snake_case
+# snake_case (Python standaard voor variabelen en functies)
+snake_case_variable = "Hallo snake_case"
 
-# i | variabele | camelCase (geef betekenis)
-
-# birthDate | variabele | snake_case
-
-# MAX_SPEED | variabele | SCREAMING_SNAKE_CASE (const)
-
-# file2path | variabele | snake_case
-
-# tempCelsius | variabele | snake_case
-
-# Calculate_total | functie | snake_case
-
-# get-user id | functie | camelCase
-
-# ParseXML | functie | camelCase
-
-# isValidPassword | functie | camelCase
-
-# sendHTTPRequest | functie | snake_case
-
-# ConvertToCsv | functie | camelCase
-
-# usermanager | class | PascalCase
-
-# XML_parser | class | PascalCase
-
-# Student_grade | class | PascalCase
-
-# math-utils | class | PascalCase
-
-# gameEngine | class | PascalCase
-
-# apiClient | class | PascalCase
+# UPPERCASE (gebruik voor constante waarden)
+CONSTANT_VALUE = 3.14
